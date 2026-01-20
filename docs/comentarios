@@ -1,0 +1,12 @@
+                 *** Page objects ***
+- Pode usar ou não BDD
+- Foco na manutenção e reaproveitamento 
+- útil para projetos com Ciclo de vida de desenvolvimento longos
+ 
+Um teste vão ser varios arquivos 
+- um arquivo de mapeamento para cadas página ou região da página(*Page.java)
+- um arquivo de base para tudo que há em comum nos mapeamentos
+- pode ter um arquivo de negócio, escrito em Gherkin(.feature)
+- um arquivo de automação, que faz referência ao .feature (.java) e ao mapeamento por obj.
+- um arquivo de hooks(Before e After centralizados)
+- um arquivo runner(executar o teste / maestro)

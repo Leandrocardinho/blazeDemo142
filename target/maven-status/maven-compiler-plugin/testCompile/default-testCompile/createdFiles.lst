@@ -1,0 +1,6 @@
+pages\CommonPage.class
+pages\ReservePage.class
+pages\HomePage.class
+steps\ComprarPassagemBDD.class
+steps\ComprarPassagemTest.class
+pages\Base.class

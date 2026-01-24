@@ -1,6 +1,9 @@
+stepsPO\Hooks.class
 pages\CommonPage.class
 pages\ReservePage.class
 pages\HomePage.class
 steps\ComprarPassagemBDD.class
+stepsPO\Runner.class
 steps\ComprarPassagemTest.class
 pages\Base.class
+stepsPO\ComprarPassagemPO.class
